@@ -44,7 +44,7 @@
   }));
 
   // Reveal on scroll
-  const items = $$('.pillars a, .card, .pubs li, .rows article, .news li, .metrics, .skills li, .dl li, .tags');
+  const items = $$('.card, .pubs li, .rows article, .metrics');
   items.forEach(el => el.classList.add('rv'));
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
