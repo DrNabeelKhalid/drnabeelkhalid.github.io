@@ -212,3 +212,7 @@ footer{margin-top:80px;font-size:13px;color:#6a7389}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}}
 
 .two .dl + .sub{margin-top:34px}
+
+.profiles{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 12px;font-size:12px;font-weight:600;color:var(--muted)}
+.profiles a:hover{color:var(--accent)}
+.profiles.big{font-size:15px;gap:8px 24px;margin:8px 0 18px;color:#c9d1e3}
